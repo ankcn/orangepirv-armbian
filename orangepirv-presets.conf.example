@@ -1,0 +1,31 @@
+# First-run presets for the Orange Pi RV image.
+# Copy to userpatches/orangepirv-presets.conf (this copy is ignored by git) and edit.
+# Shell syntax: KEY="value". Without the copy the image asks on first login as usual.
+# The values are stored in plain text in the image until the first login.
+
+ORPI_USER_NAME="opi"
+ORPI_USER_PASSWORD="change-me"
+ORPI_USER_REALNAME="Orange Pi"
+ORPI_ROOT_PASSWORD="change-me-too"
+ORPI_USER_SHELL="bash"                # bash or zsh
+
+ORPI_HOSTNAME="orangepirv"            # optional
+
+ORPI_LOCALE="en_US.UTF-8"
+ORPI_TIMEZONE="Etc/UTC"
+
+# Wi-Fi (AP6256). Leave the SSID empty to skip Wi-Fi. DHCP unless the static block is filled.
+ORPI_WIFI_SSID=""
+ORPI_WIFI_KEY=""
+ORPI_WIFI_COUNTRY="US"                # ISO 3166-1 alpha-2, sets the allowed channels
+ORPI_ETHERNET="1"                     # 1 = also configure eth0 (DHCP)
+
+# Static addressing (optional; applies to the interface that is enabled, Wi-Fi first)
+#ORPI_STATIC_IP="192.168.0.100"
+#ORPI_STATIC_MASK="255.255.255.0"
+#ORPI_STATIC_GATEWAY="192.168.0.1"
+#ORPI_STATIC_DNS="1.1.1.1 9.9.9.9"
+
+# Public SSH keys for root and the preset user (one per line, authorized_keys format).
+# Relative to userpatches/ or absolute. Also ignored by git when named orangepirv-authorized_keys.
+#ORPI_SSH_KEYS_FILE="orangepirv-authorized_keys"

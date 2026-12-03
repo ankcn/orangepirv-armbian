@@ -1,0 +1,5 @@
+verbosity=1
+bootlogo=false
+# Optional overrides, see /boot/boot.cmd:
+#disable_isp_vout=false   # keep the camera/display clock controllers (ISP and VOUT power domains stay on)
+#extraargs=
